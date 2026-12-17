@@ -4,6 +4,13 @@ RAG-based document question-answering for PDF and text files with source-aware r
 
 InsightDoc lets users upload documents, index them into a vector store, ask natural-language questions, and receive answers grounded in retrieved document context with source metadata.
 
+## Project highlights
+
+- **Built:** Upload a PDF or text file, ask a question, and see which source documents backed the answer.
+- **Stack:** Python, Streamlit, PyPDF, Sentence Transformers (MiniLM), ChromaDB, and OpenRouter.
+- **Retrieval:** Splits documents into overlapping chunks, indexes embeddings with source metadata, and retrieves relevant passages before prompting the model.
+- **Design:** Parsing, retrieval, and answer generation live in separate modules, so a poor answer can be traced to the stage that lost the evidence. [Architecture and local setup](https://github.com/awais-ai-engineer/InsightDoc-RAG#architecture)
+
 ## Architecture
 
 ```text
